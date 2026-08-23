@@ -247,7 +247,7 @@ function renderProjects(projects, filter) {
             </div>
             <h3 class="project-title">${p.name}</h3>
             <div class="project-tags">
-                ${p.tech.map(t => `<span class="project-tag">${t}</span>`).join('')}
+                ${(Array.isArray(p.tech) ? p.tech : (p.tech ? String(p.tech).split(',').map(s=>s.trim()) : [])).map(t => `<span class="project-tag">${t}</span>`).join('')}
             </div>
             <span class="project-btn" onclick="openProjectModal(${idx})">View Details <i class="fa-solid fa-arrow-right"></i></span>
         </div>
@@ -268,7 +268,7 @@ window.openProjectModal = function(index) {
         </div>
         <p class="modal-desc">${project.desc}</p>
         <div class="project-tags" style="margin-bottom: 1.5rem;">
-            ${project.tech.map(t => `<span class="project-tag">${t}</span>`).join('')}
+            ${(Array.isArray(project.tech) ? project.tech : (project.tech ? String(project.tech).split(',').map(s=>s.trim()) : [])).map(t => `<span class="project-tag">${t}</span>`).join('')}
         </div>
         <div class="modal-links">
             ${project.github !== '#' ? `<a href="${project.github}" target="_blank" class="btn btn-ghost"><i class="fa-brands fa-github"></i> Code</a>` : ''}
