@@ -20,7 +20,7 @@ const Hero = () => {
             exit="hidden"
             className="h1"
           >
-            Karthick <br /> <span className="text-accent">Sanjeevi</span>
+            KARTHICK<br /> <span className="text-accent">SANJEEVI T</span>
           </motion.h1>
 
           <motion.p

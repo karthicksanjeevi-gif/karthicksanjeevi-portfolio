@@ -8,7 +8,7 @@ const Header = () => {
       <div className="container mx-auto">
         <div className="flex flex-col lg:flex-row justify-between items-center gap-y-6 py-8">
           <Link prefetch href="/">
-            <span className="text-2xl font-semibold">Karthick<span className="text-accent">.</span></span>
+            <span className="text-2xl font-semibold">Karthick sanjeevi T<span className="text-accent">.</span></span>
           </Link>
 
           <Socials />
