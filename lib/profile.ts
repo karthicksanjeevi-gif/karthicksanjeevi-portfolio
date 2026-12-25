@@ -1,6 +1,6 @@
 // Edit your links here. Empty values show as "not added yet".
 export const profile = {
-  name: "Karthick Sanjeevi T.",
+  name: "KARTHICK SANJEEVI T",
   github: "https://github.com/karthicksanjeevi-gif", // e.g. https://github.com/your-username
   linkedin: "https://www.linkedin.com/in/karthicksanjeevi-t09", // e.g. https://www.linkedin.com/in/your-id
   email: "karthicksanjeevi09@gmail.com", // e.g. you@example.com
